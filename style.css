@@ -75,11 +75,12 @@ h2 { font-size: clamp(2.35rem, 5vw, 4rem); letter-spacing: -.045em; line-height:
 .about-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: clamp(2rem, 6vw, 5rem); }
 .about-photo { border-radius: .4rem; width: 100%; height: auto; }
 .about p { max-width: 38rem; }
-.certificate-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
-.certificate { display: grid; justify-items: center; align-content: center; min-height: 14rem; padding: 1.5rem; text-align: center; background: #fffdf7; border: 1px dashed #a68948; border-radius: .4rem; }
-.certificate-icon { display: grid; place-items: center; width: 3.25rem; height: 3.25rem; margin-bottom: .9rem; border: 1px solid #af923d; border-radius: 50%; color: var(--green); font-size: 1.25rem; }
+.certificate { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); align-items: center; gap: clamp(1rem, 4vw, 3rem); padding: clamp(1rem, 4vw, 2rem); background: #fffdf7; border: 1px solid var(--line); border-radius: .4rem; }
+.certificate-preview { width: min(100%, 11rem); }
+.certificate-preview img { height: auto; }
 .certificate h3 { font-size: clamp(1.35rem, 3vw, 1.85rem); font-weight: 400; }
 .certificate p { color: var(--muted); margin: .65rem 0 0; }
+.certificate .certificate-status { display: inline-block; margin: 0 0 .65rem; padding: .3rem .65rem; background: #eee5ca; color: #493a1d; border-radius: .35rem; font-size: .875rem; font-weight: 650; }
 .contacts { padding-top: 0; }
 .text-link { display: inline-block; color: var(--green); font-weight: 650; margin-top: 1rem; text-underline-offset: .2em; }
 .text-link:hover { color: #28734b; }
@@ -116,7 +117,7 @@ h2 { font-size: clamp(2.35rem, 5vw, 4rem); letter-spacing: -.045em; line-height:
   .eyebrow { margin-bottom: .8rem; }
   h1 { font-size: clamp(3.1rem, 13.3vw, 5rem); }
   .hero-actions { margin-top: 1.45rem; }
-  .product-grid, .about-inner, .highlight-grid, .certificate-grid { grid-template-columns: 1fr; }
+  .product-grid, .about-inner, .highlight-grid, .certificate { grid-template-columns: 1fr; }
   .highlight-grid { padding-block: .8rem; }
   .highlight-grid li { padding: .85rem 0; }
   .highlight-grid li + li { border-inline-start: 0; border-block-start: 1px solid #dfc06b55; }
