@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Мясной цех «Фаляк». Халяльная продукция, ассортимент и контакты.">
+  <title>Фаляк — мясной цех</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Фаляк — на главную">
+        <img src="assets/logo.png" width="95" height="90" alt="Фаляк, мясной цех халяль">
+      </a>
+      <nav aria-label="Разделы сайта">
+        <a href="#products">Ассортимент</a>
+        <a href="#about">О цехе</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-phone" href="tel:+79273050106">+7 927 305-01-06</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">Мясной цех «Фаляк»</p>
+          <h1 id="hero-title">Мясные<br>деликатесы<br><em>халяль</em></h1>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#products">Смотреть ассортимент</a>
+            <button class="button button-light" type="button" data-callback>Заказать звонок</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products wrap" id="products" aria-labelledby="products-title">
+      <div class="section-heading">
+        <h2 id="products-title">Ассортимент</h2>
+        <p>Примеры для макета. Наличие можно уточнить по телефону.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <img src="assets/sausage.jpg" alt="Нарезанная говяжья колбаса" width="512" height="600" loading="lazy">
+          <div class="product-text"><h3>Колбасы</h3><p>Для завтраков, сэндвичей и мясной нарезки.</p></div>
+        </article>
+        <article class="product">
+          <img src="assets/cured-beef.jpg" alt="Тонкие ломтики вяленой говядины" width="512" height="600" loading="lazy">
+          <div class="product-text"><h3>Деликатесы</h3><p>Мясные закуски к повседневному и праздничному столу.</p></div>
+        </article>
+        <article class="product">
+          <img src="assets/dumplings.jpg" alt="Пельмени в миске" width="512" height="600" loading="lazy">
+          <div class="product-text"><h3>Полуфабрикаты</h3><p>Для обеда или ужина дома.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <div class="about-brand"><img src="assets/logo.png" alt="" width="212" height="212" loading="lazy"></div>
+        <div>
+          <h2 id="about-title">Мясной цех «Фаляк»</h2>
+          <p>В «Фаляке» делают мясную продукцию халяль. За новостями можно следить в Telegram, а наличие и условия заказа уточнить по телефону.</p>
+          <a class="text-link" href="https://t.me/MeatFeastTmz">Мы в Telegram</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts wrap" id="contacts" aria-labelledby="contacts-title">
+      <div class="contact-panel">
+        <div>
+          <h2 id="contacts-title">Как заказать</h2>
+          <p>Позвоните, чтобы уточнить наличие и договориться о заказе.</p>
+        </div>
+        <div class="contact-details">
+          <a href="tel:+79273050106">+7 927 305-01-06</a>
+          <p>Ежедневно до 19:00</p>
+          <button class="button button-gold" type="button" data-callback>Заказать звонок</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Мясной цех «Фаляк»</span>
+    <a href="https://t.me/MeatFeastTmz">Telegram</a>
+  </footer>
+
+  <dialog class="callback" aria-labelledby="callback-title">
+    <form method="dialog" class="dialog-close"><button type="submit" aria-label="Закрыть">×</button></form>
+    <h2 id="callback-title">Заказать звонок</h2>
+    <p>Демо формы. Сейчас с нами можно связаться по телефону.</p>
+    <form id="callback-form">
+      <label for="phone">Ваш телефон</label>
+      <input id="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+7 900 000-00-00">
+      <button type="submit" class="button button-green">Проверить форму</button>
+      <p class="form-status" id="form-status" role="status"></p>
+    </form>
+    <a class="text-link" href="tel:+79273050106">Позвонить в «Фаляк»</a>
+  </dialog>
+</body>
+</html>
