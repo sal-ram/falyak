@@ -22,3 +22,16 @@ callbackDialog.addEventListener('close', () => {
   callbackForm.reset();
   formStatus.textContent = '';
 });
+
+if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-revealed');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: .15 });
+
+  document.querySelectorAll('[data-reveal]').forEach((element) => revealObserver.observe(element));
+}

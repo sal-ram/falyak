@@ -50,8 +50,18 @@ h1 em { color: var(--gold); font-weight: inherit; }
 .button-green { background: var(--green); color: white; }
 .button-green:hover { background: #22643f; }
 
-.products, .contacts { padding-block: clamp(3.4rem, 7vw, 6.3rem); }
+.highlights { background: #163724; color: #fffdf3; }
+.highlight-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-block: 0; padding: 1.5rem 0; list-style: none; }
+.highlight-grid li { display: grid; align-content: start; gap: .35rem; padding: .55rem clamp(.85rem, 2vw, 1.8rem); }
+.highlight-grid li:first-child { padding-left: 0; }
+.highlight-grid li + li { border-inline-start: 1px solid #dfc06b55; }
+.highlight-grid strong { color: var(--gold); font-size: clamp(1.05rem, 2vw, 1.3rem); }
+.highlight-grid span { color: #e0e8d9; }
+
+.products, .certificates, .contacts { padding-block: clamp(3.4rem, 7vw, 6.3rem); }
 .section-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; column-gap: 2rem; row-gap: .75rem; margin-bottom: 1.9rem; }
+.product-title { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem 1rem; }
+.halal-mark { border: 1px solid #af923d; border-radius: 1.5rem; padding: .3rem .75rem; background: var(--green); color: #fffdf3; font-size: .875rem; font-weight: 650; }
 h2 { font-size: clamp(2.35rem, 5vw, 4rem); letter-spacing: -.045em; line-height: 1.05; font-weight: 400; }
 .section-heading p { margin: 0; color: var(--muted); line-height: 1.5; }
 .product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.15rem; }
@@ -62,10 +72,15 @@ h2 { font-size: clamp(2.35rem, 5vw, 4rem); letter-spacing: -.045em; line-height:
 .product p, .about p, .contacts p { color: var(--muted); line-height: 1.55; margin: .65rem 0 0; }
 
 .about { background: #e9eee3; padding-block: clamp(2.75rem, 6vw, 5rem); }
-.about-inner { display: grid; grid-template-columns: minmax(12rem, .7fr) 1.3fr; align-items: center; gap: clamp(2rem, 7vw, 6rem); }
-.about-brand { background: #fff; padding: 1.25rem; border-radius: .4rem; min-height: 14rem; display: grid; place-items: center; }
-.about-brand img { height: auto; width: min(100%, 13.25rem); }
+.about-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: clamp(2rem, 6vw, 5rem); }
+.about-photo { border-radius: .4rem; width: 100%; height: auto; }
 .about p { max-width: 38rem; }
+.certificate-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
+.certificate { display: grid; justify-items: center; align-content: center; min-height: 14rem; padding: 1.5rem; text-align: center; background: #fffdf7; border: 1px dashed #a68948; border-radius: .4rem; }
+.certificate-icon { display: grid; place-items: center; width: 3.25rem; height: 3.25rem; margin-bottom: .9rem; border: 1px solid #af923d; border-radius: 50%; color: var(--green); font-size: 1.25rem; }
+.certificate h3 { font-size: clamp(1.35rem, 3vw, 1.85rem); font-weight: 400; }
+.certificate p { color: var(--muted); margin: .65rem 0 0; }
+.contacts { padding-top: 0; }
 .text-link { display: inline-block; color: var(--green); font-weight: 650; margin-top: 1rem; text-underline-offset: .2em; }
 .text-link:hover { color: #28734b; }
 .contact-panel { padding: clamp(1.5rem, 5vw, 3.75rem); background: #163724; color: #fffdf3; border-radius: .4rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem 2rem; }
@@ -93,7 +108,7 @@ h2 { font-size: clamp(2.35rem, 5vw, 4rem); letter-spacing: -.045em; line-height:
   .wrap { width: calc(100% - 2rem); }
   .header-inner { grid-template-columns: 1fr auto; gap: .15rem .5rem; padding-block: .35rem .7rem; }
   .brand img { width: 3.7rem; }
-  nav { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; gap: .6rem; border-top: 1px solid var(--line); padding-top: .4rem; }
+  nav { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; flex-wrap: wrap; gap: .1rem .6rem; border-top: 1px solid var(--line); padding-top: .4rem; }
   nav a { font-size: .9rem; padding-block: .35rem; }
   .hero { background-image: linear-gradient(0deg, #0c1b13 5%, #0c1b13e8 35%, #0c1b1355 80%, #0c1b131f), url('assets/hero.jpg'); background-position: center, 80% top; }
   .hero-inner { align-items: end; min-height: 35rem; }
@@ -101,8 +116,20 @@ h2 { font-size: clamp(2.35rem, 5vw, 4rem); letter-spacing: -.045em; line-height:
   .eyebrow { margin-bottom: .8rem; }
   h1 { font-size: clamp(3.1rem, 13.3vw, 5rem); }
   .hero-actions { margin-top: 1.45rem; }
-  .product-grid, .about-inner { grid-template-columns: 1fr; }
-  .about-brand { min-height: 0; }
+  .product-grid, .about-inner, .highlight-grid, .certificate-grid { grid-template-columns: 1fr; }
+  .highlight-grid { padding-block: .8rem; }
+  .highlight-grid li { padding: .85rem 0; }
+  .highlight-grid li + li { border-inline-start: 0; border-block-start: 1px solid #dfc06b55; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-content { animation: rise-in .6s ease-out both; }
+  .is-revealed { animation: rise-in .48s ease-out both; }
+  .button { transition: background-color .18s ease-out; }
+  @keyframes rise-in {
+    from { opacity: .2; transform: translateY(.7rem); }
+    to { opacity: 1; transform: translateY(0); }
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
